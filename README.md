@@ -100,7 +100,7 @@ results and every lesson learned.
 (compressed) and the run log. `sqlite3 data/db/release_events.db ".tables"` lists them;
 `pandas.read_sql` works directly.
 
-## Things to know before modelling
+## Things to know 
 
 - **Missing is not zero.** A film with no BOM page has no gross, not a $0 gross; a
   film with fewer than five RT reviews has a review count but no score. Filter on
