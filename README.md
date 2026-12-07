@@ -1,8 +1,5 @@
 # comp_ml_project — film release, box office, festival, award and ratings data for 378,654 films
 
-A snapshot of the NEON/ADP release-events dataset, assembled for a machine-learning
-class project. Everything here is a **copy**; the live pipeline in
-`~/NEON/ADP_Project/release_events/` is untouched and keeps running.
 
 ```
 comp_ml_project/
@@ -114,11 +111,6 @@ results and every lesson learned.
   (US theatrical releases first, most-voted first), so at snapshot time they cover
   the well-known end of the catalogue — see `docs/SNAPSHOT_INFO.txt` for how far the
   awards sweep had got. Treat "not yet fetched" differently from "fetched, none".
-- **Leakage.** Anything that happens after release (grosses, audience scores,
-  awards, review counts) is an outcome, not a feature, if you're predicting
-  performance. Pre-release features are: metadata, credits, festival premiere and
-  section, distributor, release pattern (limited vs wide), budget, rating, and
-  critic reception where it precedes wide release.
 - **Dates** are as TMDb/BOM report them (local, never timezone-shifted). A P585
   award date at year precision is stored as a year, not January 1st.
 - **Festival resolution** is probabilistic: `festival_appearances.csv` holds rows
@@ -126,5 +118,4 @@ results and every lesson learned.
   About 8% of accepted appearances are "type-1 defects" (TMDb calling a festival
   screening a premiere) — fine for most purposes, worth knowing.
 - **Terms of use.** Box Office Mojo, Rotten Tomatoes and TMDb's website were scraped
-  politely (single connection, paused, cached) for internal research. Use this data
-  for the class project; don't republish the raw scraped tables.
+  politely (single connection, paused, cached) for internal research.
