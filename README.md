@@ -128,12 +128,3 @@ results and every lesson learned.
 - **Terms of use.** Box Office Mojo, Rotten Tomatoes and TMDb's website were scraped
   politely (single connection, paused, cached) for internal research. Use this data
   for the class project; don't republish the raw scraped tables.
-
-## Ideas that fit the data
-
-Predicting US opening or total gross from pre-release signals (compare with the
-Comp Atlas's LightGBM baseline: R² 0.71 acquisition-stage, 0.84 release-plan stage);
-survival analysis of the theatrical→digital window; classifying which festival a
-film will premiere at from metadata; whether a festival premiere converts to a US
-release; critic vs audience score divergence; nearest-neighbour comp finding over
-the credits/genre/festival features; sequence models over the weekly run shapes.
