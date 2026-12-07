@@ -123,6 +123,6 @@ it used; a film with nothing has blanks plus the status columns, never zeros.
 ## Principles
 
 - **No data is never zero.** never fetched / TMDb 404 / fetched with no dates are three states.
-- **Nothing is silently dropped.** Every noted event has a resolution row with a reason; the
+- **Nothing is dropped without mentioning it.** Every noted event has a resolution row with a reason; the
   festival-shaped tail that matched nothing is exported by frequency as the promotion list.
 - **Keys never touch disk.** Read from the environment only; `redact()` on every error path.
